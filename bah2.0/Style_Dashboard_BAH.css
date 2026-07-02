@@ -1,0 +1,191 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 100%;
+}
+body{
+    font-family: Arial, sans-serif;
+    ul li {
+        list-style-type: none;
+        padding: 0;
+    }
+}
+/*  
+    }
+    a {
+        text-decoration: none;
+        color: black;
+    }
+
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+header .header-in {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.header .header-in .main_logo {
+    display: flex;
+    align-items: center;
+    border: 1px solid black;
+    padding: 10px;
+    margin: 10px;   
+
+}
+.colab_logo{
+    display: flex;
+    justify-content: space-between;
+} */
+
+
+
+
+/* Reset basic styles */
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Header Base Styling */
+.header {
+    display: inline-flex;
+    align-items: center;
+    padding: auto;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.whiteBackground {
+    background-color: #ffffff;
+}
+
+/* Distribution layouts */
+.flex-space-even {
+    justify-content: space-evenly;
+}
+
+.flex-space-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Main App Title Section */
+.applogo {
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+
+.applogo h1 {
+    font-size: 1.8rem;
+    color: #1a365d; /* Elegant deep blue */
+    letter-spacing: 1px;
+}
+
+/* Navigation Lists Layout */
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Spaces out your images/links */
+}
+
+/* Navbar Links (Home, About, Contact) */
+nav ul li a {
+    text-decoration: none;
+    color: #4a5568;
+    font-weight: 600;
+    transition: color 0.3s ease;
+    padding: 5px 10px;
+}
+
+nav ul li a:hover {
+    color: #3182ce; /* Smooth blue hover effect */
+}
+
+/* Logo Images Tuning */
+img {
+    object-fit: contain;
+    border-radius: 8px; /* Optional: smooths image corners */
+    transition: transform 0.2s ease;
+}
+
+img:hover {
+    transform: scale(1.05); /* Interactive hover scale */
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 900px) {
+    .header.flex-space-even {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    nav ul {
+        justify-content: center;
+    }
+} 
+.isro_drdo_logo {
+    display: inline-flex;
+    gap: 20px; /* Space between ISRO and DRDO logos */
+}
+.ind_flag_logo {
+    display: inline-block;
+    gap: 20px; /* Space between ISRO and DRDO logos */
+}.nav {
+    display: inline-block;
+    gap: 0px; /* Space between ISRO and DRDO logos */
+    width: 50%;
+}
+/* RIGHT SECTION: Emoji Navigation Links */
+
+
+.nav-links-section ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    gap: 0px; /* Icons ke beech ka gap */
+}
+
+.nav-links-section ul li {
+    display: inline-block;
+    text-align: center;
+    text-decoration: black ;
+}
+
+.nav-links-section ul li a {
+    text-decoration: none;
+    font-size: 1.3rem; /* Emoji ka size thoda bada kiya taaki saaf dikhe */
+    width: 42px;       /* Circular button ki width */
+    height: 42px;      /* Circular button ki height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f5f9; /* Light grey subtle background */
+    border-radius: 50%;  /* Perfect circular layout */
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+}
+
+/* Hover Effect: Jab cursor icon par jayega */
+.nav-links-section ul li a:hover {
+    background: #3b82f6; /* Modern technology blue color */
+    transform: translateY(-3px); /* Chota sa upward lift animation */
+    box-shadow: 0 5px 12px rgba(59, 130, 246, 0.3); /* Soft blue glow */
+}
+
+/* Optional Tooltip Hint (Desktop par cursor rakhne se text dikhane ke liye) */

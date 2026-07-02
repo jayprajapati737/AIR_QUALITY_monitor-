@@ -1,0 +1,569 @@
+/* Core Scifi System Theme styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0b0c0e;
+  color: #c4cbd4;
+  font-family: 'Rajdhani', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Base structural layout grid */
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR STYLING */
+.sidebar {
+  width: 240px;
+  background-color: #111317;
+  border-right: 1px solid #1f232b;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px 16px;
+}
+
+.sidebar-header {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 11px;
+  color: #4a525d;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-item {
+  color: #8892b0;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 14px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.2s ease;
+}
+
+.nav-item i {
+  width: 20px;
+  font-size: 15px;
+}
+
+.nav-item:hover, .nav-item.active {
+  background-color: #1a1e24;
+  color: #38bdf8;
+}
+
+.nav-item.active {
+  border-left: 3px solid #38bdf8;
+}
+
+.sidebar-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.launch-btn {
+  background-color: #ffedd5;
+  color: #ea580c;
+  border: none;
+  padding: 12px;
+  border-radius: 4px;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.footer-link {
+  color: #64748b;
+  text-decoration: none;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* MAIN CONTENT AREA */
+.main-content {
+  flex-grow: 1;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: #0e1013;
+}
+
+/* Alert Ticker Bar */
+.alert-ticker {
+  background-color: #17191d;
+  border: 1px solid #2e3541;
+  display: flex;
+  align-items: center;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 12px;
+  height: 34px;
+  overflow: hidden;
+}
+
+.alert-badge {
+  background-color: #fed7aa;
+  color: #ea580c;
+  font-weight: 700;
+  padding: 0 16px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.ticker-text {
+  padding: 0 16px;
+  color: #f97316;
+  white-space: nowrap;
+}
+
+/* Grid & Content Panels Layout */
+.dashboard-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.panel {
+  background-color: #121418;
+  border: 1px solid #20252e;
+  border-radius: 4px;
+  padding: 16px;
+}
+
+.panel-title {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #94a3b8;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Visuals Grid Column Layout Row */
+.grid-row-visuals {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.visual-card {
+  background-color: #121418;
+  border: 1px solid #20252e;
+  border-radius: 4px;
+  padding: 12px;
+  position: relative;
+}
+
+.card-tag {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid #334155;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 9px;
+  padding: 3px 8px;
+  border-radius: 2px;
+}
+
+.card-media {
+  height: 140px;
+  background-color: #1a1d24;
+  border-radius: 2px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+/* Abstract Telemetry Image Simulation Gradients */
+.thumb-alpha { background: radial-gradient(circle at center, #0284c7 0%, #0f172a 100%); }
+.thumb-bravo { background: linear-gradient(0deg, #1e1b4b 0%, #c2410c 100%); }
+.thumb-gamma { background: #15181f; border: 1px dashed #334155;}
+
+.timestamp-box {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: #0f172a;
+  border: 1px solid #1e293b;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 11px;
+  color: #38bdf8;
+  padding: 2px 6px;
+}
+
+.card-status {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 11px;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+.status-dot.blue { background-color: #38bdf8; }
+.status-dot.orange { background-color: #f97316; }
+.status-dot.dim { background-color: #475569; }
+
+/* Mission Log Panel Terminal Display styles */
+.log-terminal {
+  background-color: #090a0c;
+  border: 1px solid #1c2027;
+  border-radius: 4px;
+  padding: 16px;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 12px;
+  line-height: 1.8;
+  color: #94a3b8;
+}
+
+.log-time {
+  color: #38bdf8;
+  margin-right: 8px;
+}
+
+.log-highlight {
+  margin-top: 14px;
+  background-color: rgba(56, 189, 248, 0.03);
+  border: 1px dashed #1e293b;
+  padding: 10px;
+  color: #e2e8f0;
+  font-style: italic;
+}
+
+.highlight-time {
+  color: #38bdf8;
+  font-weight: bold;
+  margin-right: 10px;
+  font-style: normal;
+}
+
+/* Split Rows (Fleet & Radar Viz / Vector Metrics & Map Tracker) */
+.split-row {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 16px;
+}
+
+/* Fleet overview styles */
+.panel-header-alt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.sub-label {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 10px;
+  color: #475569;
+}
+
+.alt-title {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.icon-node-btn {
+  background: transparent;
+  border: 1px solid #2e3541;
+  color: #38bdf8;
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.asset-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.asset-row {
+  background-color: #171a21;
+  border: 1px solid #222834;
+  padding: 12px;
+  border-radius: 4px;
+}
+
+.asset-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.asset-time {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 11px;
+  color: #38bdf8;
+}
+
+.asset-time.dim { color: #64748b; }
+
+.asset-specs {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 10px;
+}
+
+.spec-label {
+  font-size: 10px;
+  color: #475569;
+}
+
+.spec-val {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.progress-container {
+  margin-top: 4px;
+}
+
+.progress-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+.progress-bar {
+  height: 4px;
+  background-color: #272d37;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+}
+.blue-fill { background-color: #ea580c; }
+.orange-fill { background-color: #475569; }
+
+/* Radar Comp Viz styling */
+.radar-display {
+  height: 180px;
+  background-color: #090a0c;
+  border: 1px solid #1c2027;
+  border-radius: 4px;
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.radar-grid-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100px;
+  height: 100px;
+  border: 1px solid #1e293b;
+}
+
+.radar-dot {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+.dot-orange { background-color: #f97316; box-shadow: 0 0 8px #f97316; }
+.dot-blue { background-color: #38bdf8; box-shadow: 0 0 8px #38bdf8; }
+
+.viz-table {
+  width: 100%;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 12px;
+  color: #64748b;
+  border-collapse: collapse;
+}
+
+.viz-table td {
+  padding: 6px 0;
+  border-bottom: 1px solid #1c2027;
+}
+
+.text-right { text-align: right; color: #cbd5e1; }
+.float-right { float: right; }
+
+/* Bottom Live Streaming Vector Metrics panel block styles */
+.vector-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid #1c2027;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.live-indicator {
+  font-size: 11px;
+  font-weight: 700;
+  color: #f97316;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pulse-dot {
+  width: 6px;
+  height: 6px;
+  background-color: #f97316;
+  border-radius: 50%;
+}
+
+.vector-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 4px;
+  color: #fff;
+}
+
+.vector-time {
+  text-align: right;
+}
+
+.time-val {
+  display: block;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 20px;
+  color: #38bdf8;
+  font-weight: 500;
+}
+
+.metrics-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.metric-card {
+  background-color: #090a0c;
+  border: 1px solid #1c2027;
+  padding: 14px;
+  border-radius: 4px;
+}
+
+.metric-label {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 10px;
+  color: #475569;
+}
+
+.metric-value {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  margin: 10px 0;
+  color: #fff;
+}
+
+.metric-unit {
+  font-size: 14px;
+  font-family: 'Rajdhani', sans-serif;
+  color: #475569;
+}
+
+.metric-line-indicator {
+  height: 2px;
+  background-color: #1e293b;
+}
+
+.line-fill {
+  height: 100%;
+  background-color: #38bdf8;
+}
+
+.signal-blocks {
+  display: flex;
+  gap: 4px;
+  height: 6px;
+  margin-top: 6px;
+}
+
+.signal-blocks .block {
+  flex-grow: 1;
+  background-color: #1e293b;
+}
+
+.signal-blocks .block.active {
+  background-color: #38bdf8;
+}
+
+/* Trajectory Map card placeholder box */
+.map-placeholder {
+  height: 142px;
+  background-color: #1c2d3d;
+  background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), radial-gradient(circle, #243c5a 10%, #0f172a 90%);
+  border-radius: 4px;
+  position: relative;
+}
+
+.map-overlay-time {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 10px;
+  background: rgba(0,0,0,0.6);
+  padding: 4px;
+  border-radius: 2px;
+  color: #38bdf8;
+}
+
+.margin-bottom {
+  margin-bottom: 10px;
+}
+
+/* Global Platform Footer metrics setup */
+.app-footer {
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 11px;
+  color: #334155;
+  padding: 10px 0;
+  border-top: 1px solid #1a1e24;
+}
+
+.footer-right-links span {
+  margin-left: 20px;
+  cursor: pointer;
+}

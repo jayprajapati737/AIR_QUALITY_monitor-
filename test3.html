@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zenith Tactical Command Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Rajdhani:wght@500;600;700&family=Roboto+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="test3.css?v=2">
+
+  <script src="https://cdn.jsdelivr.net/gh/google/earthengine-api@v0.1.320/javascript/src/ee_api_js.js"></script>
+
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDAsrVMP62UwIhiF7RLRrPnb-XSI67KAdk"></script>
+</head>
+
+<body>
+
+  <div class="master-container">
+
+
+    <header class="app-header">
+      <div class="header-left">
+        <i class="fa-solid fa-flag flag-orange"></i>
+        <div class="hd-text">
+          <span class="hd-label font-orange">IND</span>
+          <span class="hd-label font-dim">HQ</span>
+        </div>
+        <div class="header-v-divider"></div>
+        <div class="hd-partners">
+          <div class="partner-item"><span class="p-sub">PARTNER_A</span>
+            <span class="p-val"><i class="fa-solid fa-globe"></i> ISRO</span>
+          </div>
+          <div class="partner-item"><span class="p-sub">PARTNER_B</span><span class="p-val"><i
+                class="fa-solid fa-shield-halved"></i> DRDO</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-center">
+        <div class="center-brand">
+          <div class="mini-logo"><img src="main_logo.jpeg" alt="main logo" width="40px" height="40px"></div>
+          <div class="brand-titles">
+            <h1>TEAM ZENITH</h1>
+            <p>ORBITAL DATA COMMAND</p>
+          </div>
+        </div>
+        <div class="header-channels">
+          <div class="mini-channel active-blue"><span>ALPHA</span>
+            <div class="gradient-bar blue-g"></div>
+          </div>
+          <div class="mini-channel active-orange"><span>B RAVO</span>
+            <div class="gradient-bar orange-g"></div>
+          </div>
+          <div class="mini-channel"><span>GAMMA</span>
+            <div class="gradient-bar green-g"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <button class="support-btn"><i class="fa-regular fa-circle-question"></i> Support</button>
+        <div class="noti-bell"><i class="fa-regular fa-bell"></i><span class="noti-dot"></span></div>
+        <div class="user-avatar">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=60&h=60"
+            alt="Operator">
+        </div>
+      </div>
+    </header>
+    <div class="box">
+
+      <div class="workspace-core">
+
+        <aside class="icon-rail">
+          <div class="rail-top">
+            <a href="#" class="rail-btn active"><span class="dot-indicator"></span><i
+                class="fa-solid fa-satellite"></i></a>
+            <a href="#" class="rail-btn"><i class="fa-solid fa-globe"></i></a>
+            <a href="#" class="rail-btn"><i class="fa-solid fa-box-open"></i></a>
+            <a href="#" class="rail-btn"><i class="fa-solid fa-tower-cell"></i></a>
+          </div>
+          <div class="rail-bottom">
+            <button class="launch-rocket-btn" aria-role="Launch Rocket"><i class="fa-solid fa-rocket"></i></button>
+            <button class="settings-btn" aria-role="Settings"><i class="fa-solid fa-gear"></i></button>
+          </div>
+        </aside>
+
+        <section class="control-panel" id="controlPanel">
+          <div class="panel-content-wrapper">
+
+
+          <div class="panel-section">
+            <div class="panel-box">
+              <div class="section-title">
+                <span>Satellite_1</span>
+                <i class="fa-solid fa-circle-nodes dim-icon"></i>
+              </div>
+              <div class="card-stack">
+                <div class="asset-card active-border">
+                  <div class="card-row">
+                    <span class="asset-id">TROPOMI_SATELLITE_1</span>
+                  </div>
+                  <div class="card-progress-wrapper">
+                    <span class="progress-sub">ALT: 408.2KM</span>
+                    <!-- satellite status AQI sensors -->
+                  </div>
+                  <span class="progress-sub">AQI_status: 5aqi</span>
+                  <div class="progress-track">
+                    <div class="progress-fill orange-fill" style="width: 85%"></div>
+                  </div>
+                  <!-- satellite status NO2 sensors -->
+                  <span class="progress-sub">NO2_status: 5aqi</span>
+                  <div class="progress-track">
+                    <div class="progress-fill orange-fill" style="width: 85%"></div>
+                  </div>
+                  <!-- satellite status O2 sensors -->
+                  <span class="progress-sub">O2_status: 5aqi</span>
+                  <div class="progress-track">
+                    <div class="progress-fill orange-fill" style="width: 85%"></div>
+                  </div>
+                  <!-- satellite status HCHO sensors -->
+                  <span class="progress-sub">HCHO_status: 5aqi</span>
+                  <div class="progress-track">
+                    <div class="progress-fill orange-fill" style="width: 85%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+          <!-- second setalite status -->
+
+
+
+          <div class="panel-section">
+            <div class="panel-box">
+              <div class="section-title">
+                <span>Satellite_2</span>
+                <i class="fa-solid fa-circle-nodes dim-icon"></i>
+              </div>
+              <div class="card-stack">
+                <div class="asset-card active-border">
+                  <div class="card-row">
+                    <span class="asset-id">OMI SATELLITE_2</span>
+                  </div>
+                  <div class="card-progress-wrapper">
+                    <span class="progress-sub">ALT: 408.2KM</span>
+                    <!-- satellite status AQI sensors -->
+                  </div>
+                  <span class="progress-sub">AQI_status: 5aqi</span>
+                  <div class="progress-track">
+                    <div class="progress-fill orange-fill" style="width: 85%"></div>
+                  </div>
+                  <!-- satellite status NO2 sensors -->
+                  <span class="progress-sub">NO2_status: 5aqi</span>
+                  <div class="progress-track">
+                    <div class="progress-fill orange-fill" style="width: 85%"></div>
+                  </div>
+                  <!-- satellite status O2 sensors -->
+                  <span class="progress-sub">O2_status: 5aqi</span>
+                  <div class="progress-track">
+                    <div class="progress-fill orange-fill" style="width: 85%"></div>
+                  </div>
+                  <!-- satellite status HCHO sensors -->
+                  <span class="progress-sub">HCHO_status: 5aqi</span>
+                  <div class="progress-track">
+                    <div class="progress-fill orange-fill" style="width: 85%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+          <!-- 3rd section  -->
+
+          
+          <div class="panel-section">
+            <div class="panel-box">
+              <div class="section-title">
+                <span>Satellite_3</span>
+                <i class="fa-solid fa-circle-nodes dim-icon"></i>
+              </div>
+              <div class="card-stack">
+                <div class="asset-card active-border">
+                  <div class="card-row">
+                    <span class="asset-id">INSAT-3D/3DR SATELLITE_3</span>
+                  </div>
+                  <div class="card-progress-wrapper">
+                    <span class="progress-sub">ALT: 408.2KM</span>
+                    <!-- satellite status AQI sensors -->
+                  </div>
+                  <span class="progress-sub">AQI_status: 5aqi</span>
+                  <div class="progress-track">
+                    <div class="progress-fill orange-fill" style="width: 85%"></div>
+                  </div>
+                  <!-- satellite status NO2 sensors -->
+                  <span class="progress-sub">NO2_status: 5aqi</span>
+                  <div class="progress-track">
+                    <div class="progress-fill orange-fill" style="width: 85%"></div>
+                  </div>
+                  <!-- satellite status O2 sensors -->
+                  <span class="progress-sub">O2_status: 5aqi</span>
+                  <div class="progress-track">
+                    <div class="progress-fill orange-fill" style="width: 85%"></div>
+                  </div>
+                  <!-- satellite status HCHO sensors -->
+                  <span class="progress-sub">HCHO_status: 5aqi</span>
+                  <div class="progress-track">
+                    <div class="progress-fill orange-fill" style="width: 85%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+        </section>
+
+
+
+        <div class="datasets" id="datasetsPanel">
+          <div class="panel-content-wrapper">
+
+
+          <div class="panel-section">
+            <div class="section-title">MISSION_LOGS_&_DATASETS</div>
+            <div class="log-console">
+              <p><span class="log-stamp">[T+04:12]</span> Core handshake verified.</p>
+              <p><span class="log-stamp orange-stamp">[T+04:45]</span> Thermal variance +/- 0.4°C.</p>
+              <p><span class="log-stamp">[T+05:10]</span> SAR transition completed.</p>
+              <div class="console-footer-msg">>> Vector 01 nominal.</div>
+            </div>
+
+
+
+            <div class="section-title">OPERATIONAL_STATE</div>
+            <div class="state-grid">
+              <div class="state-cell">
+                <span class="cell-label">TX/RX</span>
+                <span class="cell-value blue-text">ENABLED</span>
+              </div>
+              <div class="state-cell">
+                <span class="cell-label">RADAR</span>
+                <span class="cell-value orange-text">SCANNING</span>
+              </div>
+            </div>
+
+          </div>
+          </div>
+        </div>
+
+
+        <section class="interactive-pane">
+
+          <div class="telemetry-banner">
+            <div class="banner-left">
+              <span class="live-tag"><span class="pulse-dot orange"></span> LIVE ORBITAL FEED</span>
+              <h2>ORBITAL VECTOR_01</h2>
+            </div>
+            <div class="banner-right">
+              <div class="layout-controls">
+                <button class="layout-btn active" id="toggleSatellites" title="Toggle Satellites Column">
+                  <i class="fa-solid fa-satellite"></i> <span>Satellites</span>
+                </button>
+                <button class="layout-btn active" id="toggleLogs" title="Toggle Datasets/Logs Column">
+                  <i class="fa-solid fa-terminal"></i> <span>Logs & Datasets</span>
+                </button>
+                <button class="layout-btn" id="toggleMaximize" title="Maximize Map Workspace">
+                  <i class="fa-solid fa-expand"></i> <span>Maximize Map</span>
+                </button>
+              </div>
+              <!-- <button class="action-btn"><i class="fa-solid fa-video"></i> VIDEO_LINK_01</button> -->
+              <button class="action-btn"><i class="fa-solid fa-download"></i> EXPORT_DATA</button>
+              <span class="ref-time-label">STATION REFERENCE TIME</span>
+            </div>
+          </div>
+
+          <div class="metrics-row">
+            <div class="metric-bl
+            ock">
+              <span class="m-label">ALTITUDE</span>
+              <div class="m-val">408.2 <span class="m-unit">km</span></div>
+            </div>
+            <div class="metric-block">
+              <span class="m-label">VELOCITY</span>
+              <div class="m-val">7.66 <span class="m-unit">km/s</span></div>
+            </div>
+            <div class="metric-block">
+              <span class="m-label">CURRENT AQI</span>
+              <div class="m-val">5.8 <span class="m-unit">AQI</span></div>
+            </div>
+          </div>
+
+          <div class="map-workspace">
+            <!-- connected to map coordinates in real-time with test.html -->
+            <iframe src="test_map3.html" class="map-iframe" width="100%" height="100%" style="border: none; display: block;"></iframe>
+          </div>
+
+
+        </section>
+
+
+
+      </div>
+    </div>
+  </div>
+
+
+  <script>
+    // Panel Toggle Functionality
+    const controlPanel = document.getElementById('controlPanel');
+    const datasetsPanel = document.getElementById('datasetsPanel');
+    
+    const toggleSatellitesBtn = document.getElementById('toggleSatellites');
+    const toggleLogsBtn = document.getElementById('toggleLogs');
+    const toggleMaximizeBtn = document.getElementById('toggleMaximize');
+
+    function updateMaximizeButtonState() {
+      const bothCollapsed = controlPanel.classList.contains('collapsed') && datasetsPanel.classList.contains('collapsed');
+      if (bothCollapsed) {
+        toggleMaximizeBtn.classList.add('active');
+        toggleMaximizeBtn.querySelector('span').textContent = 'Restore Layout';
+        toggleMaximizeBtn.querySelector('i').className = 'fa-solid fa-compress';
+      } else {
+        toggleMaximizeBtn.classList.remove('active');
+        toggleMaximizeBtn.querySelector('span').textContent = 'Maximize Map';
+        toggleMaximizeBtn.querySelector('i').className = 'fa-solid fa-expand';
+      }
+    }
+
+    toggleSatellitesBtn.addEventListener('click', () => {
+      controlPanel.classList.toggle('collapsed');
+      toggleSatellitesBtn.classList.toggle('active');
+      updateMaximizeButtonState();
+      
+      // Trigger window resize event so D3 map in iframe adjusts its container projection size
+      setTimeout(() => {
+        const iframe = document.querySelector('.map-iframe');
+        if (iframe && iframe.contentWindow) {
+          iframe.contentWindow.dispatchEvent(new Event('resize'));
+        }
+      }, 310);
+    });
+
+    toggleLogsBtn.addEventListener('click', () => {
+      datasetsPanel.classList.toggle('collapsed');
+      toggleLogsBtn.classList.toggle('active');
+      updateMaximizeButtonState();
+
+      // Trigger window resize event so D3 map in iframe adjusts its container projection size
+      setTimeout(() => {
+        const iframe = document.querySelector('.map-iframe');
+        if (iframe && iframe.contentWindow) {
+          iframe.contentWindow.dispatchEvent(new Event('resize'));
+        }
+      }, 310);
+    });
+
+    toggleMaximizeBtn.addEventListener('click', () => {
+      const isMaximized = toggleMaximizeBtn.classList.contains('active');
+      
+      if (isMaximized) {
+        // Restore layout
+        controlPanel.classList.remove('collapsed');
+        datasetsPanel.classList.remove('collapsed');
+        toggleSatellitesBtn.classList.add('active');
+        toggleLogsBtn.classList.add('active');
+      } else {
+        // Maximize map
+        controlPanel.classList.add('collapsed');
+        datasetsPanel.classList.add('collapsed');
+        toggleSatellitesBtn.classList.remove('active');
+        toggleLogsBtn.classList.remove('active');
+      }
+      
+      updateMaximizeButtonState();
+
+      // Trigger window resize event so D3 map in iframe adjusts its container projection size
+      setTimeout(() => {
+        const iframe = document.querySelector('.map-iframe');
+        if (iframe && iframe.contentWindow) {
+          iframe.contentWindow.dispatchEvent(new Event('resize'));
+        }
+      }, 310);
+    });
+  </script>
+</body>
+
+</html>

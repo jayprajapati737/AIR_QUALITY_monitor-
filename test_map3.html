@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive India State Map</title>
+
+  <link rel="stylesheet" href="test_map3.css?v=2" />
+</head>
+<body>
+  <div class="map-container-frame">
+    <div id="map-canvas"></div>
+    <div id="map-tooltip" class="tooltip hidden"></div>
+    <div id="map-info" class="map-info" role="region" aria-label="Map information">
+      <button id="info-toggle" class="panel-toggle" aria-expanded="true" type="button">Info ▾</button>
+      <div class="info-content">
+        <div><strong>Mode:</strong> <span id="info-mode">Districts</span></div>
+        <div><strong>Selected:</strong> <span id="info-selected">None</span></div>
+        <div><strong>Hover:</strong> <span id="info-hover">None</span></div>
+        <div><strong>Lat:</strong> <span id="info-lat">--</span> <strong>Lon:</strong> <span id="info-lon">--</span></div>
+        <div><strong>Zoom:</strong> <span id="info-zoom">1.00</span></div>
+      </div>
+    </div>
+    <div id="map-legend" class="map-legend" role="region" aria-label="Map legend">
+      <button id="legend-toggle" class="panel-toggle" aria-expanded="true" type="button">Legend ▾</button>
+      <div class="legend-content">
+        <div class="legend-header">
+          <input id="legend-search" class="legend-search" type="search" placeholder="Search region..." />
+          <button id="view-toggle" class="legend-toggle" type="button">Districts view</button>
+          <button id="legend-reset" class="legend-reset" type="button">Reset</button>
+        </div>
+        <div class="gas-filter-container">
+          <button class="gas-filter-btn active" data-gas="HCHO">HCHO</button>
+          <button class="gas-filter-btn" data-gas="NO2">NO2</button>
+          <button class="gas-filter-btn" data-gas="O3">O3</button>
+          <button class="gas-filter-btn" data-gas="CO2">CO</button>
+        </div>
+        <div class="coord-search-container">
+          <input id="lat-search" class="coord-search" type="number" step="any" placeholder="Latitude" />
+          <input id="lon-search" class="coord-search" type="number" step="any" placeholder="Longitude" />
+          <button id="coord-search-btn" class="legend-toggle" type="button">Go</button>
+        </div>
+        <div id="legend-items"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="test_map3.jsx?v=2"></script>
+</body>
+</html>

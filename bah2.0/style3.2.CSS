@@ -1,0 +1,623 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0f1115; /* Dark background to mimic application frame */
+  color: #e2e8f0;
+  font-family: 'Rajdhani', sans-serif;
+  padding: 20px;
+}
+
+/* Header Container */
+.command-header {
+  display: flex;
+  align-items: center;
+  background-color: #16191d;
+  border-bottom: 2px solid #232830;
+  height: 90px;
+  padding: 0 24px;
+  gap: 20px;
+  /* user-select: none; */
+}
+/* Common Section Typography layout */
+.header-section {
+  display: flex;
+  align-items: center;
+}
+
+.text-group, .partner {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 11px;
+  color: #64748b;
+  letter-spacing: 1.5px;
+  font-weight: 500;
+}
+
+.value {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #e2e8f0;
+}
+
+.orange-text {
+  color: #f97316;
+}
+
+/* Dividers */
+.divider {
+  width: 1px;
+  height: 50px;
+  background-color: #2e3541;
+  margin: 0 5px;
+}
+
+/* Left Section: Region */
+.region-box {
+  gap: 15px;
+}
+
+.flag-icon {
+  font-size: 24px;
+  color: #f97316;
+}
+
+/* Partners Box */
+.partners-box {
+  gap: 30px;
+}
+
+.partner-val {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.partner-icon {
+  font-size: 16px;
+  color: #94a3b8;
+}
+
+/* Center Section: Logo & Brand */
+.center-logo-title {
+  margin-left: auto; /* Pushes element beautifully */
+  margin-right: auto;
+  gap: 16px;
+}
+
+.logo-wrapper {
+  background: white;
+  padding: 4px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+.logo-placeholder {
+  width: 48px;
+  height: 48px;
+  background: #0f172a;
+  border: 2px solid #38bdf8;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #38bdf8;
+  font-size: 20px;
+}
+
+.title-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.main-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+.subtitle {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #94a3b8;
+  margin-top: 4px;
+  font-weight: 600;
+}
+* Channels / Video Feeds Box */
+.channels-box {
+  display: flex;
+  gap: 12px;
+}
+
+.channel-card {
+  width: 85px;
+  height: 65px;
+  background: #1e222b;
+  border: 1px solid #334155;
+  border-radius: 4px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  position: relative;
+  transition: border-color 0.2s;
+}
+
+.channel-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.channel-name {
+  font-size: 10px;
+  font-family: 'Roboto Mono', monospace;
+  color: #94a3b8;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.blue-dot { background-color: #38bdf8; }
+.orange-dot { background-color: #fb923c; }
+
+/* Status card borders */
+.channel-card.active-blue { border-color: #38bdf8; }
+.channel-card.active-orange { border-color: #fb923c; }
+
+/* Pseudo-thumbnails using gradients to replicate abstract graphics */
+.channel-thumb {
+  height: 32px;
+  border-radius: 2px;
+  background-size: cover;
+}
+
+.thumb-alpha {
+  background: linear-gradient(135deg, #0f172a 30%, #0369a1 100%);
+  opacity: 0.7;
+}
+
+.thumb-bravo {
+  background: linear-gradient(0deg, #4c1d95 0%, #ea580c 100%);
+  opacity: 0.8;
+}
+
+.thumb-gamma {
+  background: linear-gradient(135deg, #022c22 0%, #0d9488 100%);
+  opacity: 0.5;
+}
+
+/* Right Utilities Box */
+.right-utilities {
+  gap: 20px;
+}
+
+.support-btn {
+  background: transparent;
+  border: 1px solid #334155;
+  color: #e2e8f0;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 14px;
+  padding: 8px 18px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.support-btn:hover {
+  background: #232830;
+}
+
+.notification-bell {
+  position: relative;
+  font-size: 20px;
+  color: #94a3b8;
+  cursor: pointer;
+  background: #232830;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.noti-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 8px;
+  height: 8px;
+  background-color: #fb923c;
+  border-radius: 50%;
+}
+
+.profile-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid #3b82f6;
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* LAYOUT DISTRIBUTION VIEWPORT FRAME */
+.app-viewport {
+  display: flex;
+  flex-grow: 1;
+  height: calc(100vh - 55px);
+  width: 100vw;
+}
+
+/* SLIM ICON RAIL */
+.icon-rail {
+  width: 50px;
+  background-color: #0f1115;
+  border-right: 1px solid #1c2026;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  flex-shrink: 0;
+}
+
+.rail-top, .rail-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  width: 100%;
+}
+
+.rail-btn {
+  color: #4a525d;
+  font-size: 18px;
+  text-decoration: none;
+  position: relative;
+  width: 100%;
+  text-align: center;
+  padding: 8px 0;
+}
+
+.rail-btn.active { color: #fff; }
+
+.dot-indicator {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 12px;
+  background-color: #38bdf8;
+}
+
+.launch-rocket-btn {
+  background: #ffedd5;
+  color: #ea580c;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.settings-btn {
+  background: transparent;
+  border: none;
+  color: #4a525d;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* LEFT CONTROL PANEL (1/4 Width Layout) */
+.control-panel {
+  width: 280px;
+  background-color: #121418; /* Obsidian Dark Fill */
+  border-right: 1px solid #1c2026;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.panel-section {
+  margin-bottom: 24px;
+}
+.panel-section.no-margin { margin-bottom: 0; }
+
+.section-title {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 12px;
+  color: #8492a6;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dim-icon { color: #3a414c; font-size: 14px; }
+
+/* Card Stacking styling */
+.card-stack { display: flex; flex-direction: column; gap: 10px; }
+
+.asset-card {
+  background-color: #171a20;
+  border: 1px solid #232932;
+  padding: 12px;
+  border-radius: 4px;
+}
+
+.asset-card.active-border { border-color: #2e3742; }
+
+.card-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.asset-id { font-weight: 700; font-size: 14px; color: #fff; letter-spacing: 0.5px;}
+
+.badge {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 9px;
+  padding: 2px 6px;
+  border-radius: 2px;
+  font-weight: 500;
+}
+.blue-badge { background-color: rgba(56, 189, 248, 0.1); color: #38bdf8; }
+.gray-badge { background-color: #232932; color: #64748b; }
+
+.card-progress-wrapper {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+.progress-track {
+  height: 3px;
+  background-color: #232932;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-fill { height: 100%; }
+.blue-fill { background-color: #ea580c; }
+.gray-fill { background-color: #4a525d; }
+
+/* Mission Log Console Terminal style block */
+.log-console {
+  background-color: #090a0d;
+  border: 1px solid #1c2026;
+  border-radius: 4px;
+  padding: 12px;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 11px;
+  line-height: 1.8;
+  color: #94a3b8;
+}
+
+.log-stamp { color: #38bdf8; margin-right: 6px; }
+.log-stamp.orange-stamp { color: #f97316; }
+
+.console-footer-msg {
+  margin-top: 10px;
+  border-top: 1px solid #171a20;
+  padding-top: 8px;
+  color: #38bdf8;
+}
+
+/* State metrics grid layout */
+.state-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.state-cell {
+  background-color: #171a20;
+  border: 1px solid #232932;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.cell-label { display: block; font-size: 10px; color: #4a525d; margin-bottom: 4px; }
+.cell-value { font-weight: 700; font-size: 14px; letter-spacing: 0.5px; }
+
+.blue-text { color: #38bdf8; }
+.orange-text { color: #f97316; }
+
+/* RIGHT INTERACTIVE PANE (3/4 Width Interactive Workspace Layout) */
+.interactive-pane {
+  flex-grow: 1;
+  background-color: #0b0c0e;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.telemetry-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.live-tag {
+  font-size: 11px;
+  color: #f97316;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.telemetry-banner h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+  margin-top: 4px;
+}
+
+.banner-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+
+.action-btn {
+  background-color: #121418;
+  border: 1px solid #232932;
+  color: #c4cbd4;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 12px;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ref-time-label {
+  position: absolute;
+  bottom: -18px;
+  right: 0;
+  font-size: 10px;
+  color: #3a414c;
+  letter-spacing: 1px;
+}
+
+/* Metrics Displays Layout */
+.metrics-row {
+  display: flex;
+  gap: 16px;
+}
+
+.metric-block {
+  background-color: #121418;
+  border: 1px solid #1c2026;
+  padding: 16px 24px;
+  border-radius: 4px;
+  min-width: 180px;
+}
+
+.m-label { font-size: 10px; color: #4a525d; letter-spacing: 0.5px; }
+.m-val { font-family: 'Orbitron', sans-serif; font-size: 28px; font-weight: 700; color: #fff; margin-top: 4px;}
+.m-unit { font-family: 'Rajdhani', sans-serif; font-size: 14px; color: #4a525d; }
+
+/* SIMULATED MAP INTERACTIVE CANVAS */
+.map-workspace {
+  flex-grow: 1;
+  background-color: #101216;
+  border: 1px solid #1c2026;
+  border-radius: 4px;
+  position: relative;
+  /* Dark tactical vector map background pattern grid simulation layout */
+  background-image: 
+    radial-gradient(circle at 60% 60%, rgba(56, 189, 248, 0.05) 0%, transparent 60%),
+    linear-gradient(rgba(28, 32, 38, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(28, 32, 38, 0.1) 1px, transparent 1px);
+  background-size: 100% 100%, 40px 40px, 40px 40px;
+}
+
+.map-coordinates-box {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  background-color: rgba(9, 10, 13, 0.85);
+  border: 1px solid #1c2026;
+  padding: 10px 14px;
+  border-radius: 4px;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.sector-tag { color: #4a525d; display: block; margin-top: 4px; font-size: 10px; }
+
+.map-zoom-controls {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #232932;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.map-zoom-controls button {
+  background-color: #121418;
+  color: #8492a6;
+  border: none;
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+  cursor: pointer;
+}
+.map-zoom-controls button:first-child { border-bottom: 1px solid #232932; }
+
+/* Interactive tracking asset targets style overlay */
+.target-radar-ping {
+  position: absolute;
+  top: 60%;
+  left: 55%;
+  width: 10px;
+  height: 10px;
+  background-color: #8b5cf6;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 8px rgba(139, 92, 246, 0.2);
+}
+
+.city-label-overlay {
+  position: absolute;
+  top: 55%;
+  left: 57%;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.1;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+}
+
+.city-label-overlay span {
+  font-size: 16px;
+  color: #8492a6;
+  font-weight: 500;
+}

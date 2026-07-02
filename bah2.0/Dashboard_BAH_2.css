@@ -1,0 +1,799 @@
+/* VIEWPORT GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+body {
+  display: flex;
+  background-color: #0b0c0e;
+  color: #c4cbd4;
+  font-family: 'Rajdhani', sans-serif;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  /* Rigid constraints: Absolutely zero page scrollbars */
+}
+
+/* MASTER WRAPPER */
+.master-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  overflow-x: auto
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+}
+
+/* 1. TACTICAL GLOBAL HEADER SYSTEM */
+.app-header {
+  height: 65px;
+  background-color: #14171c;
+  border-bottom: 1px solid #1f242e;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  flex-shrink: 0;
+  /* Prevents header compression */
+  gap: 20px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.flag-orange {
+  color: #f97316;
+  font-size: 18px;
+  margin-right: 12px;
+}
+
+.hd-text {
+  display: flex;
+  flex-direction: column;
+  font-weight: 700;
+  line-height: 1.1;
+  font-size: 14px;
+}
+
+.font-orange {
+  color: #f97316;
+}
+
+.font-dim {
+  color: #475569;
+}
+
+.header-v-divider {
+  width: 1px;
+  height: 35px;
+  background-color: #232935;
+  margin: 0 20px;
+}
+
+.hd-partners {
+  display: flex;
+  gap: 24px;
+}
+
+.partner-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.p-sub {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 9px;
+  color: #475569;
+}
+
+.p-val {
+  font-size: 15px;
+  font-weight: 700;
+  color: #cbd5e1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.p-val i {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.header-center {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.center-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mini-logo {
+  background: #fff;
+  color: #0f1115;
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+}
+
+.brand-titles {
+  display: flex;
+  gap: 10px;
+}
+
+.brand-titles h1 {
+
+  font-family: 'Orbitron', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1;
+}
+
+.brand-titles p {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #38bdf8;
+  margin-top: 2px;
+}
+
+/* Top inline stream channel selectors */
+.header-channels {
+  display: flex;
+  gap: 8px;
+}
+
+.mini-channel {
+  background-color: #1a1e26;
+  border: 1px solid #282f3d;
+  border-radius: 4px;
+  width: 55px;
+  height: 42px;
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 9px;
+  color: #64748b;
+}
+
+.mini-channel.active-blue {
+  border-color: #38bdf8;
+  color: #38bdf8;
+}
+
+.mini-channel.active-orange {
+  border-color: #f97316;
+  color: #f97316;
+}
+
+.gradient-bar {
+  height: 16px;
+  border-radius: 2px;
+  opacity: 0.6;
+}
+
+.blue-g {
+  background: linear-gradient(135deg, #0284c7, #0f172a);
+}
+
+.orange-g {
+  background: linear-gradient(135deg, #c2410c, #1e1b4b);
+}
+
+.green-g {
+  background: linear-gradient(135deg, #0d9488, #022c22);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.support-btn {
+  background: transparent;
+  border: 1px solid #2c3545;
+  color: #94a3b8;
+  padding: 6px 14px;
+  border-radius: 16px;
+  font-size: 13px;
+  font-family: 'Roboto Mono', monospace;
+  cursor: pointer;
+}
+
+.noti-bell {
+  position: relative;
+  font-size: 18px;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.noti-dot {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 6px;
+  height: 6px;
+  background-color: #f97316;
+  border-radius: 50%;
+}
+
+.user-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #3b82f6;
+}
+
+.user-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 2. MAIN APPLICATION CORE WORKSPACE AREA */
+.workspace-core {
+  display: flex;
+  flex-grow: 1;
+  /* Automatically takes up all remaining vertical viewport space */
+  height: calc(100vh - 65px);
+  width: 100vw;
+  height: 100%;
+  overflow: hidden;
+  /* Absolute no scrollbars anywhere in the app */
+}
+
+/* SIDE NAVIGATION RAIL */
+.icon-rail {
+  width: 55px;
+  background-color: #101216;
+  border-right: 1px solid #1f242e;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  flex-shrink: 0;
+}
+
+.rail-top,
+.rail-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  width: 100%;
+}
+
+.rail-btn {
+  color: #4a5568;
+  font-size: 20px;
+  position: relative;
+  width: 100%;
+  text-align: center;
+  padding: 6px 0;
+}
+
+.rail-btn.active {
+  color: #fff;
+}
+
+.dot-indicator {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 14px;
+  background-color: #38bdf8;
+}
+
+.launch-rocket-btn {
+  background: #ffedd5;
+  color: #ea580c;
+  border: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.settings-btn {
+  background: transparent;
+  border: none;
+  color: #4a5568;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* CONTROL PANEL (1/4 Width Column Layout) */
+.control-panel {
+  width: 300px;
+  height: fit-content;
+  background-color: #14161d;
+  border-right: 1px solid #1f242e;
+  /* padding: 20px; */
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 1;
+}
+.datasets {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+margin-left: 20px;
+
+}
+
+
+.panel-section {
+  margin-bottom: 24px;
+  border-bottom: 1px solid #1f242e;
+  padding-bottom: 20px;
+}
+
+
+.section-title {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 12px;
+  color: #64748b;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dim-icon {
+  color: #2e3745;
+}
+
+.card-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin: 10px 0;
+}
+
+.asset-card {
+  background-color: #1b1e26;
+  border: 1px solid #282f3d;
+  padding: 14px;
+  border-radius: 4px;
+}
+
+.asset-card.active-border {
+  border-color: #384254;
+}
+
+.card-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.asset-id {
+  font-weight: 700;
+  font-size: 14px;
+  color: #fff;
+}
+
+.badge {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 2px;
+}
+
+.blue-badge {
+  background-color: rgba(56, 189, 248, 0.1);
+  color: #38bdf8;
+}
+
+.gray-badge {
+  background-color: #282f3d;
+  color: #64748b;
+}
+
+.card-progress-wrapper {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.progress-track {
+  height: 4px;
+  background-color: #282f3d;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+}
+
+.orange-fill {
+  background-color: #ea580c;
+}
+
+.gray-fill {
+  background-color: #4b5563;
+}
+
+.log-console {
+  background-color: #0b0d10;
+  border: 1px solid #1f242e;
+  border-radius: 4px;
+  padding: 14px;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 11px;
+  line-height: 1.8;
+  color: #94a3b8;
+}
+
+.log-stamp {
+  color: #38bdf8;
+  margin-right: 6px;
+}
+
+.log-stamp.orange-stamp {
+  color: #f97316;
+}
+
+.console-footer-msg {
+  margin-top: 12px;
+  border-top: 1px solid #1b1e26;
+  padding-top: 8px;
+  color: #38bdf8;
+}
+
+.state-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.state-cell {
+  background-color: #1b1e26;
+  border: 1px solid #282f3d;
+  padding: 12px;
+  border-radius: 4px;
+}
+
+.cell-label {
+  display: block;
+  font-size: 11px;
+  color: #475569;
+  margin-bottom: 4px;
+}
+
+.cell-value {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.blue-text {
+  color: #38bdf8;
+}
+
+.orange-text {
+  color: #f97316;
+}
+
+/* INTERACTIVE VIEW FIELD (3/4 Width Layout Map Space) */
+.interactive-pane {
+  flex-grow: 1;
+  flex-shrink: 1;
+max-width: 100%;
+  background-color: #0b0c0e;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.telemetry-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+
+.telemetry-banner h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #fff;
+  margin-top: 4px;
+}
+
+.banner-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+.action-btn {
+  background-color: #14161d;
+  border: 1px solid #282f3d;
+  color: #c4cbd4;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 12px;
+  padding: 10px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ref-time-label {
+  position: absolute;
+  bottom: -20px;
+  right: 0;
+  font-size: 11px;
+  color: #3a414c;
+  letter-spacing: 1px;
+}
+
+.metrics-row {
+  display: flex;
+  gap: 20px;
+}
+
+.metric-block {
+  background-color: #14161d;
+  border: 1px solid #1f242e;
+  padding: 18px 28px;
+  border-radius: 4px;
+  min-width: 200px;
+}
+
+.m-label {
+  font-size: 11px;
+  color: #475569;
+  letter-spacing: 0.5px;
+}
+
+.m-val {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+  margin-top: 6px;
+}
+
+.m-unit {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 15px;
+  color: #475569;
+}
+
+/* THE WORKSPACE TACTICAL RADAR GRID CANVAS MAP FIELD */
+.map-workspace {
+  display: flex;
+  flex-grow: 1;
+  /* Stretches fluidly to perfectly lock with workspace bottom boundary */
+  background-color: #0f1116;
+  border: 1px solid #1f242e;
+  border-radius: 4px;
+  position: relative;
+  /* Dark space grid background setup */
+  /* background-image: 
+    radial-gradient(circle at 50% 60%, rgba(139, 92, 246, 0.04) 0%, transparent 50%),
+    linear-gradient(rgba(31, 36, 46, 0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(31, 36, 46, 0.15) 1px, transparent 1px);
+  background-size: 100% 100%, 50px 50px, 50px 50px; */
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  flex-shrink: 0;
+
+}
+
+.map-coordinates-box {
+  position: absolute;
+  display: flex;
+  height: 100%;
+  width: 100%;
+  flex-direction: column;
+  /* bottom: 20px; */
+  /* left: 20px; */
+  background-color: rgba(11, 13, 16, 0.9);
+  border: 1px solid #1f242e;
+  padding: 12px;
+  border-radius: 4px;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 12px;
+  line-height: 1.6;
+  gap: 12px;
+}
+
+
+
+
+/* THE VECTOR MAP CORE POSITION LAYOUT CANVAS FRAME */
+.map-workspace {
+  flex-grow: 1;
+  border: 1px solid #1f242e;
+  border-radius: 4px;
+  position: relative;
+  background-color: #0b0c0e;
+  /* Continuous pure tactical deep background */
+  overflow: hidden;
+  /* Cyberpunk style grid simulation backing lines setup */
+  background-image:
+    linear-gradient(rgba(31, 36, 46, 0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(31, 36, 46, 0.15) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.tactical-vector-space {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* Vector Shape Scale limits configuration rules */
+.india-vector-shape {
+  height: 95%;
+  max-width: 100%;
+  filter: drop-shadow(0 0 25px rgba(56, 189, 248, 0.05));
+}
+
+.land-path {
+  fill: #13161c;
+  /* Light matte gray tactical fill tone value */
+  stroke: #38bdf8;
+  /* High-contrast neon cyan outline boundary edge */
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: fill 0.3s ease;
+}
+
+.land-path:hover {
+  fill: #181d26;
+  /* Subtle highlight tracking feedback effect */
+}
+
+/* LOCATOR NODE PIN GROUP LAYOUT GRID SYSTEM */
+.radar-locator-node {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+}
+
+/* Purple Radar Ping core design layout styling */
+.tactical-ping {
+  width: 12px;
+  height: 12px;
+  background-color: #a78bfa;
+  border-radius: 50%;
+  position: relative;
+  box-shadow: 0 0 0 8px rgba(167, 139, 250, 0.3);
+}
+
+/* Infinite automated scan pulse animation overlay layout */
+.tactical-ping::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  box-shadow: 0 0 0 20px rgba(167, 139, 250, 0);
+  animation: radar-pulse 2s infinite ease-out;
+}
+
+@keyframes radar-pulse {
+  0% {
+    box-shadow: 0 0 0 0px rgba(167, 139, 250, 0.5);
+  }
+
+  100% {
+    box-shadow: 0 0 0 25px rgba(167, 139, 250, 0);
+  }
+}
+
+/* Sci-fi layout tag block placement rules */
+.city-tag-popup {
+  position: absolute;
+  left: 24px;
+  white-space: nowrap;
+  color: #ffffff;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.1;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+  pointer-events: none;
+}
+
+.city-tag-popup span {
+  font-size: 16px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+/* FLOATING OVERLAYS (HUD COMPONENTS) */
+.map-coordinates-box {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background-color: rgba(11, 13, 16, 0.9);
+  border: 1px solid #1f242e;
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 12px;
+  line-height: 1.6;
+  z-index: 10;
+}
+
+.sector-tag {
+  color: #475569;
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+}
+
+.map-zoom-controls {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #282f3d;
+  border-radius: 4px;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.map-zoom-controls button {
+  background-color: #14161d;
+  color: #64748b;
+  border: none;
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.map-zoom-controls button:first-child {
+  border-bottom: 1px solid #282f3d;
+}
